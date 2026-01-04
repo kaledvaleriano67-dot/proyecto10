@@ -1,0 +1,37 @@
+[
+    {
+    "id": 1,
+    "name": "orquidea",
+    "price": 19,
+    "img": "https://tse1.mm.bing.net/th/id/OIP.qgfum8sOgM28rM6HP9HNPgHaFb?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "quanty": 1
+    },
+    {
+    "id": 2,
+    "name": "azalea",
+    "price": 6,
+    "img": "https://lotsofplants.com/cdn/shop/products/image_ee461228-9bba-466b-ad2e-0910641abb28_1000x1000_crop_center.jpg?v=1633558625",
+    "quanty": 1
+    },
+    {
+    "id": 3,
+    "name": "maceta con rosal",
+    "price": 21,
+    "img": "https://img.alicdn.com/bao/uploaded/i1/2204115574642/O1CN01VfksO61kA5H26Anf6_!!0-item_pic.jpg",
+    "quanty": 1
+    },
+    {
+    "id": 4,
+    "name": "girasol",
+    "price": 14,
+    "img": "https://th.bing.com/th/id/R.44aaa2ec0ef6307ec09156935d36b054?rik=5j%2f%2fn8dONP0%2f0Q&riu=http%3a%2f%2fwww.socwall.com%2fimages%2fwallpapers%2f19940-4272x2848.jpg&ehk=5%2baUPpZCeXNOhKj5HVaZ6H3rD7uv6hhCsVGIzbVQy6E%3d&risl=1&pid=ImgRaw&r=0",
+    "quanty": 1
+    },
+    {
+    "id": 5,
+    "name": "clavel",
+    "price": 9,
+    "img": "https://tse1.mm.bing.net/th/id/OIP.wt8ezjxH0A6H3aeZebMXwQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "quanty": 1
+    }
+]
